@@ -1,0 +1,7 @@
+[project]
+name = "mcp-client"
+version = "0.1.0"
+dependencies = ["requests",
+                "python-dotenv",
+                "mcp-client"
+               ]
